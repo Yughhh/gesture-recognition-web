@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AirCanvas Ai</string>
+    <string name="title_activity_main">AirCanvas Ai</string>
+    <string name="package_name">com.aircanvas.ai</string>
+    <string name="custom_url_scheme">com.aircanvas.ai</string>
+</resources>
